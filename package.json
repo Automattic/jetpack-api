@@ -1,6 +1,6 @@
 {
 	"name": "@automattic/jetpack-api",
-	"version": "2.2.8",
+	"version": "2.2.9-alpha",
 	"description": "Jetpack Api Package",
 	"homepage": "https://github.com/Automattic/jetpack/tree/HEAD/projects/js-packages/api/#readme",
 	"bugs": {
@@ -21,7 +21,7 @@
 		"test-coverage": "pnpm run test --coverage"
 	},
 	"dependencies": {
-		"@automattic/jetpack-config": "^1.1.2",
+		"@automattic/jetpack-config": "^1.1.3-alpha",
 		"@wordpress/url": "5.2.0"
 	},
 	"devDependencies": {
